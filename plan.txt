@@ -1,0 +1,110 @@
+ Month 1 — Core Go (30 days)
+
+  ┌─────┬───────────────────────────────────────────────────────────────────────────┐
+  │ Day │                                   Topic                                   │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 1   │ Syntax, vars, const, zero values, type inference/conversion               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 2   │ if/for/switch, functions, multi-return, named returns                     │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 3   │ Arrays — value semantics, memory layout                                   │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 4   │ Slices — len/cap/backing array mental model                               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 5   │ append, reallocation, aliasing, shared backing array                      │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 6   │ copy, three-index slicing, nil vs empty slice, 15 predict-output problems │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 7   │ Maps — create/lookup/delete/comma-ok/nil map panic                        │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 8   │ Map internals (buckets/growth), concurrent access, sync.Map               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 9   │ Strings/bytes/runes, UTF-8, strings.Builder                               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 10  │ Pointers — value vs pointer semantics                                     │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 11  │ Structs, embedding, tags                                                  │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 12  │ Pointer vs value receivers — when each, why                               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 13  │ Interfaces — implicit impl, empty interface, type assertion/switch        │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 14  │ Interface internals — dynamic type/value, typed nil trap                  │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 15  │ Generics — type params, constraints, comparable                           │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 16  │ io.Reader/Writer — stdlib interface idiom                                 │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 17  │ Closures, higher-order funcs                                              │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 18  │ defer — eval timing, loop capture, stacking order                         │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 19  │ panic/recover, named return + defer mutation                              │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 20  │ Error handling — sentinel, custom errors, %w                              │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 21  │ errors.Is/As, wrapping chains, retryable vs not                           │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 22  │ Goroutines — scheduler, GOMAXPROCS, M:N model                             │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 23  │ Channels — unbuffered/buffered, send/recv/close semantics                 │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 24  │ Channel state table (nil/open/closed), select                             │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 25  │ sync.Mutex/RWMutex/WaitGroup                                              │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 26  │ sync.Once/Cond/Pool, atomic                                               │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 27  │ Concurrency patterns — worker pool, fan-in/out, pipeline                  │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 28  │ context — cancel/timeout/deadline, propagation                            │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 29  │ JSON gotchas, time package pitfalls (monotonic clock, tz)                 │
+  ├─────┼───────────────────────────────────────────────────────────────────────────┤
+  │ 30  │ Revision + self-test: predict-output on all above                         │
+  └─────┴───────────────────────────────────────────────────────────────────────────┘
+
+  Month 2 — Systems + backend (30 days)
+
+  ┌───────┬─────────────────────────────────────────────────────────────────────────┐
+  │  Day  │                                  Topic                                  │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 31–33 │ Memory — stack/heap, escape analysis (-gcflags="-m"), GC basics         │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 34–35 │ Go runtime — G/M/P, work stealing, goroutine states                     │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 36–38 │ net/http — server, client, middleware, timeouts, graceful shutdown      │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 39    │ Functional options pattern, API design                                  │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 40–42 │ database/sql + Postgres/MySQL — connection pooling, txns                │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 43–44 │ Redis integration patterns                                              │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 45–46 │ Kafka — producer/consumer, at-least-once semantics                      │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 47–49 │ Testing — table-driven, subtests, httptest, mocks, race detector        │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 50–51 │ Benchmarking + pprof profiling                                          │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 52    │ Tooling — go vet, golangci-lint, gofmt, go.mod/modules                  │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 53–55 │ gRPC/protobuf (skip if role doesn't need)                               │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 56–58 │ Production design — retries, circuit breaker, rate limit, observability │
+  ├───────┼─────────────────────────────────────────────────────────────────────────┤
+  │ 59–60 │ Revision + mock system design (Kafka→worker→Redis→API)                  │
+  └───────┴─────────────────────────────────────────────────────────────────────────┘
+
+  Month 3 — DSA + interview sim (30 days)
+
+  Order: arrays → strings → hashmap → two-pointer → sliding window → stack/queue → linked list → binary search → intervals → trees → DFS/BFS → heap → backtracking → graphs → DP.
+
+  ~2 days/topic, 3-4 problems each, Go code only, state time/space complexity out loud. Last 4 days: full mock interviews (coding + Go internals Q&A + system design).
+
+  Daily loop, every topic: learn → notes → tiny code → predict output → run → explain why → 3-5 problems → edge cases.
+
+  Start tomorrow Day 1.
+
+
+   https://claude.ai/code/artifact/a8670651-a685-451e-8baa-006e3f52b573
